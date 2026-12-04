@@ -2,6 +2,8 @@ DRAFT. Not reviewed by an experienced repairer. Do not open anything that plugs 
 
 # repair-cafe-guides
 
+[![ci](https://github.com/andrew-myers-collab/repair-cafe-guides/actions/workflows/ci.yml/badge.svg)](https://github.com/andrew-myers-collab/repair-cafe-guides/actions/workflows/ci.yml)
+
 A repair cafe needs short guides that a volunteer can follow and a visitor can read. This repository holds a triage guide, eight repair guides for battery-powered and low-voltage items, a tools-and-parts master list, a visitor sign, and a Python linter. The linter checks that the safety step comes first, that each parts list is complete, and that no guide tells a reader to open mains-powered equipment. The guides are a draft. A person with repair and electronics experience must review them before anyone uses them at an event.
 
 ## Quick start
