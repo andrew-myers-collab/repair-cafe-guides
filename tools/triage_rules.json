@@ -1,0 +1,26 @@
+{
+  "note": "First matching rule wins. A reviewer can change a reason here without a code change.",
+  "keys": {
+    "mains_powered": "bool",
+    "lithium_cell": "bool",
+    "swollen_or_hot": "bool",
+    "child_safety_item": "bool",
+    "medical": "bool",
+    "battery_v": "number"
+  },
+  "repair_result": "REPAIR HERE",
+  "rules": [
+    {"id": 1, "key": "mains_powered", "test": "true", "result": "DO NOT REPAIR",
+     "reason": "mains-powered item; do not open it"},
+    {"id": 2, "key": "medical", "test": "true", "result": "DO NOT REPAIR",
+     "reason": "medical item; this cafe does not repair medical items"},
+    {"id": 3, "key": "swollen_or_hot", "test": "true", "result": "DO NOT REPAIR",
+     "reason": "swollen or hot item; stop, move the item outside, and tell the host"},
+    {"id": 4, "key": "lithium_cell", "test": "true", "result": "REFER",
+     "reason": "lithium cell or pack; refer it. Listed lithium packs meet standards such as IEC 62133-2:2017+AMD1:2021 and UL 2054:2021 (3rd ed.), and a repair can break that. This cafe makes no claim of meeting them"},
+    {"id": 5, "key": "battery_v", "test": "above", "value": 6, "result": "REFER",
+     "reason": "battery above 6 V; refer it"},
+    {"id": 6, "key": "child_safety_item", "test": "true", "result": "REFER",
+     "reason": "child safety item; refer it. Toy rules are in ASTM F963-23 and 16 CFR part 1250, and this cafe makes no claim of compliance"}
+  ]
+}

@@ -1,0 +1,12 @@
+item_id,name,spec,type,qty,safety_note
+T-001,Eye protection,safety glasses or goggles,tool,1,Wear when you cut or scrape or glue or solder
+T-002,Side cutters,small flush type,tool,1,Wear eye protection and cut away from your face
+T-003,Wire stripper,adjustable for 20 to 26 AWG,tool,1,Keep your fingers behind the jaws
+T-004,Soldering iron,low power with a stand,tool,1,The tip is hot; return it to the stand after each use
+T-005,Solder,lead-free with rosin core,consumable,1,Work in a ventilated area and wash your hands after use
+T-006,Electrical tape,vinyl,consumable,1,Peel slowly so the tape does not snap back
+T-007,Third-hand stand,clamp stand with two clips,tool,1,Check that the clips hold the part before you solder
+T-008,Plug 3.5 mm,3-pole stereo type with sleeve and strain relief,part,1,Check the plug for sharp or loose parts
+T-009,Abrasive pad,fine 400 grit or finer,consumable,1,Wear eye protection and brush dust away from your face
+T-010,Magnifier,5x to 10x,tool,1,Do not leave it in direct sunlight
+T-011,Spare item,none,tool,1,Keep clear of the jaws
